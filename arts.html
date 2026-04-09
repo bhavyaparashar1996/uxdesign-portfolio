@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arts - Bhava Parashar</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Bhava Parashar</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="design-work.html">Design Work</a></li>
+                <li><a href="arts.html">Arts</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="arts">
+            <h2>Arts</h2>
+            <div class="arts-grid">
+                <div class="art-item">
+                    <img src="https://picsum.photos/300/200?random=6" alt="Art piece 1 placeholder">
+                    <h3>Artwork 1</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="art-item">
+                    <img src="https://picsum.photos/300/200?random=7" alt="Art piece 2 placeholder">
+                    <h3>Artwork 2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="art-item">
+                    <img src="https://picsum.photos/300/200?random=8" alt="Art piece 3 placeholder">
+                    <h3>Artwork 3</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Bhava Parashar. All rights reserved.</p>
+    </footer>
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Basic password protection (not secure - client-side only)
+        var password = prompt("Enter password to view this page:");
+        if (password !== "secret") {
+            alert("Incorrect password");
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>
